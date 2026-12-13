@@ -2,7 +2,7 @@
 # Node tasks delegate to npm; Swift and app tasks delegate to the root Makefile.
 
 [tools]
-node = "20.19.0"
+node = "22.23.5"
 
 [tasks.install]
 description = "Install OpenSpec and other npm devDependencies from the lockfile"
