@@ -7,6 +7,11 @@
     "specs:check": "OPENSPEC_TELEMETRY=0 openspec validate --all --strict --no-interactive"
   },
   "devDependencies": {
-    "@fission-ai/openspec": "1.14.1"
+    "@fission-ai/openspec": "2.3.0"
+  },
+  "overrides": {
+    "skills": {
+      "tar": "8.1.7"
+    }
   }
 }
