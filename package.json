@@ -10,8 +10,8 @@
     "@fission-ai/openspec": "2.3.0"
   },
   "overrides": {
-    "skills": {
-      "tar": "8.1.7"
+    "@fission-ai/openspec": {
+      "skills": "1.13.1"
     }
   }
 }
